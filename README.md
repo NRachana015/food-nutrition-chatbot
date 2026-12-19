@@ -366,7 +366,7 @@ The project's previously recorded test run completed with **41 passed**. Run the
 
 **Project Repository:** [Food Nutrition Chatbot on GitHub](https://github.com/NRachana015/food-nutrition-chatbot)
 
-**Live Demo:** [Open NutriBot](https://food-nutrition-chatbot-4ys8af95qffyeu48wtu6wm.streamlit.app/)
+**Live Demo:** [Open NutriBot](https://foodnutribot.streamlit.app)
 
 ---
 
